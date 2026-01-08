@@ -6,6 +6,8 @@ import dotenv from "dotenv";
 import authrouter from "./routes/auth.js";
 import adminRoutes from "./routes/admin.js";
 import uploadRoutes from './routes/upload.js';
+import hotelDetailRoutes from "./routes/hotelDetail.js";
+import wishlistRoutes from "./routes/Wishlist.js";
 
 dotenv.config();
 
@@ -31,6 +33,10 @@ mongoose
 app.use("/", authrouter);     
 app.use("/admin", adminRoutes);
 app.use('/', uploadRoutes);
+app.use("/hotel", hotelDetailRoutes);
+app.use("/",wishlistRoutes);
+
+
 
 /* ---------------- TEST ROUTE ---------------- */
 app.get("/", (req, res) => {

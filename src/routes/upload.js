@@ -1,6 +1,6 @@
 import express from 'express';
 import multer from 'multer';
-import { uploadImage, uploadMultipleImages } from '../controller/upload.js';
+import { uploadImage, uploadMultipleImages } from "../controllers/upload.js";
 
 const router = express.Router();
 

@@ -1,7 +1,7 @@
 import express from "express";
 
-import { getUsers } from "../controller/UserController.js";
-import { deleteUser } from "../controller/UserController.js";
+import { getUsers } from "../controllers/UserController.js";
+import { deleteUser } from "../controllers/UserController.js";
 
 import { protect, adminOnly } from "../middleware/authmiddleware.js";
 

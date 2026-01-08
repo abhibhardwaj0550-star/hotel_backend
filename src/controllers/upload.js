@@ -38,7 +38,6 @@ export const uploadMultipleImages = async (req, res) => {
                 folder: 'uploads',
             });
         });
-
         const results = await Promise.all(uploadPromises);
 
         const images = results.map((result) => ({
